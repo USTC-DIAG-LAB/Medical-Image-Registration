@@ -10,6 +10,12 @@ Package version: **1.0.0**. Keep the package directory structure intact; `VERSIO
 | `Experiments/` | Dataset preparation, case manifests, experimental settings and FOTMIR/ICP/FGR/ANTs runs | [Experiments README](Experiments/README.md) |
 | `Results/` | Original case-level measurements, summary tables and metric plots | [Results README](Results/README.md) |
 
+## Article citation
+
+FOTMIR is described in the following paper for the [Code & Data](https://journal.hep.com.cn/fcs/EN/collections/1162450770487599133) special column of *Frontiers of Computer Science* (FCS).
+
+**Cited as:** Feng Bian, Lin Chen, Hu Ding. FOTMIR: A Fast Optimal Transport-Based Tool for Multimodal Medical Image Registration. Front. Comput. Sci., 2026. DOI: [10.1007/s11704-026-61746-9](https://doi.org/10.1007/s11704-026-61746-9).
+
 ## Install and launch
 
 Use Python with Tkinter for the desktop interface. Run from this directory:
@@ -37,4 +43,4 @@ Software citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 Use `v1.0.0` as the tag when publishing this package. The project repository is [Medical-Image-Registration](https://github.com/USTC-DIAG-LAB/Medical-Image-Registration). To identify the installed package, run `python Software/one_click_registration.py --version`.
 
-The authors commit to maintaining FOTMIR for at least two years after publication of the accompanying Frontiers of Computer Science article. Report installation problems, reproducibility questions and software issues through [GitHub Issues](https://github.com/USTC-DIAG-LAB/Medical-Image-Registration/issues). The repository will link to the published article when its final DOI is assigned.
+The authors commit to maintaining FOTMIR for at least two years after publication of the accompanying Frontiers of Computer Science article. Report installation problems, reproducibility questions and software issues through [GitHub Issues](https://github.com/USTC-DIAG-LAB/Medical-Image-Registration/issues).
